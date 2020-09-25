@@ -5,4 +5,4 @@ Welcome to the Ph.D. Thesis wiki!
 * [Master thesis](https://github.com/Perevalov/phd_thesis/wiki/Master-Thesis)
 * [Benchmarking RuBQ](https://github.com/Perevalov/phd_thesis/wiki/Benchmarking-RuBQ)
 * [Improving QA via answer type classification](https://github.com/Perevalov/phd_thesis/wiki/Improving-QA-quality-via-answer-type-classification)
-* NEL for Russian
+* [NEL for Russian](https://github.com/Perevalov/phd_thesis/wiki/NEL-for-Russian)
