@@ -2,6 +2,6 @@ Welcome to the Ph.D. Thesis wiki!
 
 ## Research ideas/ready papers
 
-* Master thesis
-* Benchmarking RuBQ
-* Improving QA via answer type classification
+* [Master thesis](https://github.com/Perevalov/phd_thesis/wiki/Master-Thesis)
+* [Benchmarking RuBQ](https://github.com/Perevalov/phd_thesis/wiki/Benchmarking-RuBQ)
+* [Improving QA via answer type classification](https://github.com/Perevalov/phd_thesis/wiki/Improving-QA-quality-via-answer-type-classification)
