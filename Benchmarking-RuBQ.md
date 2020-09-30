@@ -1,4 +1,5 @@
 **Aim:** To make a multilingual ensemble QA system in order to improve QA quality.
+**New metric:** Multi-criteria target function
 
 Repository: [https://github.com/Perevalov/benchmarking_RuBQ](https://github.com/Perevalov/benchmarking_RuBQ)
 
