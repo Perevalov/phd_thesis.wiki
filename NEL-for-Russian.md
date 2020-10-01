@@ -4,4 +4,4 @@
 * Find or create benchmarks
 * Evaluate systems
 
-Additionally: enable users to load their own data (for business cases).
+Additionally: enable users to load their own data (for business cases), data depersonification.
