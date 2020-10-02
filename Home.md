@@ -7,3 +7,7 @@ Welcome to the Ph.D. Thesis wiki!
 * [Improving QA via answer type classification](https://github.com/Perevalov/phd_thesis/wiki/Improving-QA-quality-via-answer-type-classification)
 * [NEL for Russian](https://github.com/Perevalov/phd_thesis/wiki/NEL-for-Russian)
 * Identifying labeling errors in data via question embeddings visualization and analysis
+
+## Competitions
+
+* [SeMantic AnsweR Type prediction task ](https://smart-task.github.io/). [Repository](https://github.com/Perevalov/iswc-classification)
