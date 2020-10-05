@@ -2,7 +2,18 @@
 
 **New metric:** Multi-criteria target function -- to show the overall score of QA system from multiple points of view and to show how two (or more) systems combined together could correct mistakes of each other.
 
-**Ensembling:** Bucket of models. A "bucket of models" is an ensemble technique in which a model selection algorithm is used to choose the best model for each problem. Model selection algorithm -- train a classifier based on systems' answers for Dev subset i.e. given question text get most appropriate model and language.
+**Key Points:**
+* Measure not only correct answers but also how the system deals with unanswerable questions (see "New metric").
+* NN based vs Rule-Based QA-system (Quality and Runtime comparison)
+* Native language vs Machine translation (named entities)
+* Language features: Russian is a synthetic and Fusional language (as German), while English is an Analytic language. Russian has many unique words. Russan also has non-fixed word order, which causes problems with language modeling (e.g. via n-grams). Additionally, Russian is written in Cyrillic letters.
+
+**Future work:**
+1. Named entity linking system for Russian
+2. Linked data translation (to correctly translate named entities)
+3. Ensembling QA systems
+
+**Ensembling:** Bucket of models. A "bucket of models" is an ensemble technique in which a model selection algorithm is used to choose the best model for each problem. Model selection algorithm -- train a classifier based on systems' answers for Dev subset i.e. given question text get the most appropriate model and language.
 
 Repository: [https://github.com/Perevalov/benchmarking_RuBQ](https://github.com/Perevalov/benchmarking_RuBQ)
 
