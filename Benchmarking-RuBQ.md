@@ -12,7 +12,7 @@
 
 **Future work:**
 1. Named entity linking system for Russian
-2. Linked data translation (to correctly translate named entities)
+2. Linked data translation (to correctly translate named entities and measure translation quality)
 3. Ensembling QA systems
 
 **Ensembling:** Bucket of models. A "bucket of models" is an ensemble technique in which a model selection algorithm is used to choose the best model for each problem. Model selection algorithm -- train a classifier based on systems' answers for Dev subset i.e. given question text get the most appropriate model and language. Use a predicted answer type as an additional feature.
