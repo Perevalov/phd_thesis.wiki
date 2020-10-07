@@ -1,5 +1,7 @@
 **Aim:** To make a multilingual ensemble QA system in order to improve QA quality.
 
+**Hypothesis:** there are differences between QA systems caused by language features.
+
 **New metric:** Multi-criteria target function -- to show the overall score of QA system from multiple points of view and to show how two (or more) systems combined together could correct mistakes of each other.
 
 **Key Points:**
