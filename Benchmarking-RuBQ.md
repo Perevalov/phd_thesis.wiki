@@ -1,4 +1,4 @@
-**Aim:** To make a multilingual ensemble QA system in order to improve QA quality.
+**Aim:** To make a comparison between 2 QA systems and 2 languages.
 
 **Hypothesis:** there are differences between QA systems caused by language features.
 
@@ -16,6 +16,15 @@
 3. Ensembling QA systems (3.1 Translating input data)
 
 **Ensembling:** Bucket of models. A "bucket of models" is an ensemble technique in which a model selection algorithm is used to choose the best model for each problem. Model selection algorithm -- train a classifier based on systems' answers for Dev subset i.e. given question text get the most appropriate model and language. Use a predicted answer type as an additional feature.
+
+**Papers to cite:**
+* [Are All Languages Equally Hard to Language-Model?](https://ryancotterell.github.io/papers/cotterell+alc.naacl18.pdf)
+* [Flesh Reading ease for Russian](https://www.researchgate.net/publication/324583915_Assessment_of_reading_difficulty_levels_in_Russian_academic_texts_Approaches_and_metrics)
+* [Dependency distance as complexity measure](http://www.paaljapan.org/conference2011/ProcNewest2011/pdf/poster/P-13.pdf)
+* [Dependency distance as complexity measure 2](https://www.researchgate.net/publication/273459859_Dependency_Distance_as_a_Metric_of_Language_Comprehension_Difficulty)
+* R. Flesch. How to write plain English: A book for lawyers and consumers. Harpercollins, 1979
+* [Lexical Complexity: Type Token Ratio](https://www.birmingham.ac.uk/Documents/college-artslaw/cels/essays/languageteaching/DaxThomas2005a.pdf)
+* Ure, J (1971). Lexical density and register differentiation. In G. Perren and J.L.M. Trim (eds), Applications of Linguistics, London: Cambridge University Press. 443-452.
 
 Repository: [https://github.com/Perevalov/benchmarking_RuBQ](https://github.com/Perevalov/benchmarking_RuBQ)
 
