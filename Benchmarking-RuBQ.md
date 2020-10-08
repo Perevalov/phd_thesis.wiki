@@ -11,8 +11,8 @@
 * Language features: Russian is a synthetic and Fusional language (as German), while English is an Analytic language. Russian has many unique words. Russan also has non-fixed word order, which causes problems with language modeling (e.g. via n-grams). Additionally, Russian is written in Cyrillic letters.
 
 **Future work:**
-1. Named entity linking system for Russian
-2. Linked data translation (to correctly translate named entities and measure translation quality)
+1. Linked data translation (to correctly translate named entities and measure translation quality)
+2. Named entity linking system for Russian
 3. Ensembling QA systems (3.1 Translating input data)
 
 **Ensembling:** Bucket of models. A "bucket of models" is an ensemble technique in which a model selection algorithm is used to choose the best model for each problem. Model selection algorithm -- train a classifier based on systems' answers for Dev subset i.e. given question text get the most appropriate model and language. Use a predicted answer type as an additional feature.
