@@ -1,6 +1,6 @@
-**Aim:** To make a comparison between 2 QA systems and 2 languages.
+**Aim:** To make a comparison between 2 QA systems and 2 languages. Find if there are any differences and explain its' causes.
 
-**Hypothesis:** there are differences between QA systems caused by language features.
+**Hypothesis:** the differences between QA systems are caused by language features.
 
 **New metric:** Multi-criteria target function -- to show the overall score of QA system from multiple points of view and to show how two (or more) systems combined together could correct mistakes of each other.
 
