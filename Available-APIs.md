@@ -18,6 +18,6 @@ Documentation here: [http://webengineering.ins.hs-anhalt.de:41001/apidocs/](http
 
 ## gAnswer QA system
 
-Deployed on docker10.
+Deployed on `docker10`
 
 Request example: `curl -G "http://docker10.ins.hs-anhalt.de:9999/gSolve/" --data-urlencode 'data={"question":"Where was Barack Obama born"}'`
