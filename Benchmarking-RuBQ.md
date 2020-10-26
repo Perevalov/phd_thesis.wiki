@@ -25,6 +25,15 @@
 * R. Flesch. How to write plain English: A book for lawyers and consumers. Harpercollins, 1979
 * [Lexical Complexity: Type Token Ratio](https://www.birmingham.ac.uk/Documents/college-artslaw/cels/essays/languageteaching/DaxThomas2005a.pdf)
 * Ure, J (1971). Lexical density and register differentiation. In G. Perren and J.L.M. Trim (eds), Applications of Linguistics, London: Cambridge University Press. 443-452.
+* [Translation problem for ML QA](https://link.springer.com/chapter/10.1007/978-3-540-70939-8_43)
+* [Combining 5-W QA systems](https://www.isca-speech.org/archive/archive_papers/interspeech_2009/papers/i09_2703.pdf)
+* [Combining QA-systems via Answer Validation](https://link.springer.com/chapter/10.1007/978-3-540-78135-6_47)
+* [Imporving QA for Reading Comprehension by Combining](https://www.aaai.org/Papers/Workshops/2005/WS-05-10/WS05-10-008.pdf)
+* [Ricardo Usbeck](https://arxiv.org/pdf/1710.08634.pdf)
+* [Cross-lingual QA](https://www.aclweb.org/anthology/W16-1403.pdf)
+* [Machine Tranlation errors](https://arxiv.org/pdf/1912.05200.pdf)
+* [Multi Domain Multi Lingual QA](https://www.aclweb.org/anthology/L18-1440.pdf)
+* [Towards End-to-End Multilingual Question Answering](https://doi.org/10.1007/s10796-020-09996-1)
 
 Repository: [https://github.com/Perevalov/benchmarking_RuBQ](https://github.com/Perevalov/benchmarking_RuBQ)
 
