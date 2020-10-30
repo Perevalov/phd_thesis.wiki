@@ -21,3 +21,7 @@ Documentation here: [http://webengineering.ins.hs-anhalt.de:41001/apidocs/](http
 Deployed on `docker10`
 
 Request example: `curl -G "http://docker10.ins.hs-anhalt.de:9999/gSolve/" --data-urlencode 'data={"question":"Where was Barack Obama born"}'`
+
+## Ask Platypus QA system (UI only)
+
+`https://askplatyp.us/`
