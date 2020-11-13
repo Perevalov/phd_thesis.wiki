@@ -1,9 +1,9 @@
-**Aim:** create one of the first NEL systems for the Russian language and benchmark it with the others
+**Aim:** show how can linked data annotation help to improve end-to-end machine translations (Russian-English)
 
 **Tasks:**
 * Find RUS-ENG benchmarks;
-* Translate using Google and Yandex;
-* Translate using Google and Yandex + NEL;
+* Translate using Google and Yandex (or OpenNMT);
+* Translate using Google and Yandex (or OpenNMT) + NEL;
 * Evaluate results with BLEU.
 
 **References:**
@@ -15,5 +15,15 @@
 * [Incorporating Named Entity Information into Neural Machine Translation](https://link.springer.com/chapter/10.1007/978-3-030-60450-9_31)
 * [The Impact of Named Entity Translation for Neural Machine Translation](https://link.springer.com/chapter/10.1007/978-981-13-3083-4_6)
 * [Incorporating External Annotation to improve Named Entity Translation in NMT](https://www.aclweb.org/anthology/2020.eamt-1.6/)
+* [Neural Machine Translation and Linked Data](https://upcommons.upc.edu/bitstream/handle/2117/168617/141928.pdf?sequence=1&isAllowed=y)
+* [**Machine Translation: Phrase-Based, Rule-Based and Neural Approaches with Linguistic Evaluation**](https://content.sciendo.com/view/journals/cait/17/2/article-p28.xml)
+* [Augmenting Neural Machine Translation with Knowledge Graphs](https://arxiv.org/pdf/1902.08816.pdf)
+* [Machine Translation using Semantic Web Technologies: A Survey](https://www.sciencedirect.com/science/article/abs/pii/S1570826818300301)
+* [Linking Knowledge Graphs across Languages with Semantic Similarityand Machine Translation](http://mlp.computing.dcu.ie/mlp2017/docs/proceeding.pdf#page=43)
 
-Additionally: enable users to load their own data (for business cases), data depersonification.
+**Contributions:**
+* A simple approach to improve machine translation
+* A system or framework (MT system aware) for improving MT with Linked data
+
+**Future work:**
+* Multilingual application
