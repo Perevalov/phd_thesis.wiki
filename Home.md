@@ -6,6 +6,7 @@ Welcome to the Ph.D. Thesis wiki!
 * [Benchmarking RuBQ](https://github.com/Perevalov/phd_thesis/wiki/Benchmarking-RuBQ)
 * [Improving QA via answer type classification](https://github.com/Perevalov/phd_thesis/wiki/Improving-QA-quality-via-answer-type-classification)
 * [Improving Machine Translation with NEL](https://github.com/Perevalov/phd_thesis/wiki/NEL-for-Russian)
+* [An AutoML system for text classification](https://github.com/Perevalov/phd_thesis/wiki/AutoML-Text-Classification)
 * Identifying labeling errors in data via question embeddings visualization and analysis
 * On the features of human-chatbot interaction via text and voice interfaces
 
