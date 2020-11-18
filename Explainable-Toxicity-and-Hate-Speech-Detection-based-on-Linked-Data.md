@@ -1,7 +1,6 @@
 **References:**
 
 * [Measuring and Mitigating Unintended Bias in Text Classification](https://dl.acm.org/doi/pdf/10.1145/3278721.3278729)
-* [Classification of Online Toxic Comments  Using Machine Learning Algorithms](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9120939)
 * [Can We Achieve More with Less?Exploring Data Augmentation for Toxic CommentClassification](https://arxiv.org/pdf/2007.00875.pdf)
 * [Challenges for Toxic Comment Classification: An In-Depth Error Analysis](https://arxiv.org/pdf/1809.07572.pdf)
 * [Nuanced Metrics for Measuring Unintended Bias with Real Data for Text Classification](https://arxiv.org/pdf/1903.04561.pdf)
