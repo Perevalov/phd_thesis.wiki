@@ -12,3 +12,5 @@
 * [Hate speech detection: Challenges and solutions](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0221152)
 
 Offensive language incorporates: hate speech, toxic speech, cyberbullying.
+
+Use linked data to replace entities with types to make typical templates of hate speech.
