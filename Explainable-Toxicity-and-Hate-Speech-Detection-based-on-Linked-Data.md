@@ -1,3 +1,7 @@
+Possible Unintended bias definition -- a model contains unintended bias if it performs better for comments containing some particular identity terms than for comments containing others.
+
+Example of unintended bias -- the model may give comments that contain the word ‘gay’ scores above the threshold independently of whether the comment is toxic.
+
 **Possible research questions:**
 * Can we cluster typical hate speech patterns? (Use BERT embeddings to visualize)
 * What groups of comments or specific terms (race, sexuality, religion) are most frequent in hate speech?
