@@ -1,7 +1,20 @@
+**Possible research questions:**
+* Can we cluster typical hate speech patterns? (Use BERT embeddings to visualize)
+* What groups of comments or specific terms (race, sexuality, religion) are most frequent in hate speech?
+* What is the unintended bias in such groups/terms?
+* Do we have a cultural/language aspect in hate speech (e.g.different languages have different biases)?
+* How well is the multilingual aspect presented in the literature?
+* What are the most frequent entity types in hate speech w.r.t wikified data?
+* Can we increase classification quality and remove unintended bias while adding contextual information from Wikidata to the comment text?
+
+**Possible outcomes:**
+* Create Russian hate speech dataset based on VK;
+* Wikified datasets;
+
 **References:**
 
 * [Measuring and Mitigating Unintended Bias in Text Classification](https://dl.acm.org/doi/pdf/10.1145/3278721.3278729)
-* [Can We Achieve More with Less?Exploring Data Augmentation for Toxic CommentClassification](https://arxiv.org/pdf/2007.00875.pdf)
+* [Can We Achieve More with Less? Exploring Data Augmentation for Toxic Comment Classification](https://arxiv.org/pdf/2007.00875.pdf)
 * [Challenges for Toxic Comment Classification: An In-Depth Error Analysis](https://arxiv.org/pdf/1809.07572.pdf)
 * [Nuanced Metrics for Measuring Unintended Bias with Real Data for Text Classification](https://arxiv.org/pdf/1903.04561.pdf)
 * [Automated Hate Speech Detection and the Problem of Offensive Language](https://arxiv.org/pdf/1703.04009.pdf)
@@ -11,7 +24,7 @@
 * [Hate speech detection: Challenges and solutions](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0221152)
 * [Reducing Unintended Identity Bias in Russian Hate Speech Detection](https://arxiv.org/pdf/2010.11666.pdf)
 * [A Multilingual Evaluation for Online Hate Speech Detection](https://dl.acm.org/doi/abs/10.1145/3377323)
-* [DETECTION OF HATE SPEECH IN SOCIAL NETWORKS:A SURVEY ON MULTILINGUAL CORPUS](https://d1wqtxts1xzle7.cloudfront.net/58627496/csit90208.pdf?1552635644=&response-content-disposition=inline%3B+filename%3DDETECTION_OF_HATE_SPEECH_IN_SOCIAL_NETWO.pdf&Expires=1605720543&Signature=VFHO9MW0g4r7v5yABxLO-ZGd1t~Kk-H6Re2a5vI5ueYyNWkKY-Ku-w-KUOOx3EYqneWfIRq2ikwoPX66HaqJVa8Y667zKuII-Cf4ftwfq5pzPhPzvFHfe-L02gmaYIrtkuuPncnxdFTmEcpXJtosCDF0cUukhnxSawu8dT55kQXcVgqrajc7BvAbC5-lPn-ctEtSzsAXp1FJUtm5wArquu6pNDQPmebD9gjODhrsHrSmSkVIWaCAOan4uuteFZo3ZwYgeWvcrPIjPHgvK30NRUgzXzm5oxCw5DrErqoos3OGL4MRX1b2DhLIwRvVx6EN6yEeHu0na8VTs70EVjQgpw__&Key-Pair-Id=APKAJLOHF5GGSLRBV4ZA)
+* [DETECTION OF HATE SPEECH IN SOCIAL NETWORKS: A SURVEY ON MULTILINGUAL CORPUS](https://d1wqtxts1xzle7.cloudfront.net/58627496/csit90208.pdf?1552635644=&response-content-disposition=inline%3B+filename%3DDETECTION_OF_HATE_SPEECH_IN_SOCIAL_NETWO.pdf&Expires=1605720543&Signature=VFHO9MW0g4r7v5yABxLO-ZGd1t~Kk-H6Re2a5vI5ueYyNWkKY-Ku-w-KUOOx3EYqneWfIRq2ikwoPX66HaqJVa8Y667zKuII-Cf4ftwfq5pzPhPzvFHfe-L02gmaYIrtkuuPncnxdFTmEcpXJtosCDF0cUukhnxSawu8dT55kQXcVgqrajc7BvAbC5-lPn-ctEtSzsAXp1FJUtm5wArquu6pNDQPmebD9gjODhrsHrSmSkVIWaCAOan4uuteFZo3ZwYgeWvcrPIjPHgvK30NRUgzXzm5oxCw5DrErqoos3OGL4MRX1b2DhLIwRvVx6EN6yEeHu0na8VTs70EVjQgpw__&Key-Pair-Id=APKAJLOHF5GGSLRBV4ZA)
 * [Language Agnostic Hate Speech Detection](https://dl.acm.org/doi/abs/10.1145/3397271.3401447)
 * [Deep Learning Models for Multilingual Hate Speech Detection](https://arxiv.org/abs/2004.06465)
 * [Multilingual and Multi-Aspect Hate Speech Analysis](https://arxiv.org/abs/1908.11049)
