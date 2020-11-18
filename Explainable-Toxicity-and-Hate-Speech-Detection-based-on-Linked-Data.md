@@ -10,3 +10,5 @@
 * [A Survey on Hate Speech Detection using Natural Language Processing](https://www.aclweb.org/anthology/W17-1101.pdf)
 * [Hateful Symbols or Hateful People? Predictive Features for Hate Speech Detection on Twitter](https://www.aclweb.org/anthology/N16-2013.pdf)
 * [Hate speech detection: Challenges and solutions](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0221152)
+
+Offensive language incorporates: hate speech, toxic speech, cyberbullying.
