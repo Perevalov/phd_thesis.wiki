@@ -10,6 +10,11 @@
 * [Hateful Symbols or Hateful People? Predictive Features for Hate Speech Detection on Twitter](https://www.aclweb.org/anthology/N16-2013.pdf)
 * [Hate speech detection: Challenges and solutions](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0221152)
 * [Reducing Unintended Identity Bias in Russian Hate Speech Detection](https://arxiv.org/pdf/2010.11666.pdf)
+* [A Multilingual Evaluation for Online Hate Speech Detection](https://dl.acm.org/doi/abs/10.1145/3377323)
+* [DETECTION OF HATE SPEECH IN SOCIAL NETWORKS:A SURVEY ON MULTILINGUAL CORPUS](https://d1wqtxts1xzle7.cloudfront.net/58627496/csit90208.pdf?1552635644=&response-content-disposition=inline%3B+filename%3DDETECTION_OF_HATE_SPEECH_IN_SOCIAL_NETWO.pdf&Expires=1605720543&Signature=VFHO9MW0g4r7v5yABxLO-ZGd1t~Kk-H6Re2a5vI5ueYyNWkKY-Ku-w-KUOOx3EYqneWfIRq2ikwoPX66HaqJVa8Y667zKuII-Cf4ftwfq5pzPhPzvFHfe-L02gmaYIrtkuuPncnxdFTmEcpXJtosCDF0cUukhnxSawu8dT55kQXcVgqrajc7BvAbC5-lPn-ctEtSzsAXp1FJUtm5wArquu6pNDQPmebD9gjODhrsHrSmSkVIWaCAOan4uuteFZo3ZwYgeWvcrPIjPHgvK30NRUgzXzm5oxCw5DrErqoos3OGL4MRX1b2DhLIwRvVx6EN6yEeHu0na8VTs70EVjQgpw__&Key-Pair-Id=APKAJLOHF5GGSLRBV4ZA)
+* [Language Agnostic Hate Speech Detection](https://dl.acm.org/doi/abs/10.1145/3397271.3401447)
+* [Deep Learning Models for Multilingual Hate Speech Detection](https://arxiv.org/abs/2004.06465)
+* [Multilingual and Multi-Aspect Hate Speech Analysis](https://arxiv.org/abs/1908.11049)
 
 
 Offensive language incorporates: hate speech, toxic speech, cyberbullying.
