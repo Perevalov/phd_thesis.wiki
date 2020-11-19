@@ -14,6 +14,7 @@ Example of unintended bias -- the model may give comments that contain the word 
 **Possible outcomes:**
 * Create Russian hate speech dataset based on VK;
 * Wikified datasets;
+* Tool for removing toxic comments.
 
 **Datasets:**
 * [Jigsaw Multilingual Toxic Comment Classification](https://www.kaggle.com/c/jigsaw-multilingual-toxic-comment-classification/data)
