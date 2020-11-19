@@ -16,9 +16,9 @@ Example of unintended bias -- the model may give comments that contain the word 
 * Wikified datasets;
 
 **Datasets:**
-* [Hate Speech Dataset](https://github.com/Vicomtech/hate-speech-dataset)
-* [Detecting Insults in Social Commentary](https://www.kaggle.com/c/detecting-insults-in-social-commentary/)
 * [Jigsaw Multilingual Toxic Comment Classification](https://www.kaggle.com/c/jigsaw-multilingual-toxic-comment-classification/data)
+
+We use one dataset to ensure we use the same definition for toxicity because the datasets are not standardized (see Challenges for Toxic Comment Classification: An In-Depth Error Analysis)
 
 
 **References:**
