@@ -3,7 +3,7 @@ Possible Unintended bias definition -- a model contains unintended bias if it pe
 Example of unintended bias -- the model may give comments that contain the word ‘gay’ scores above the threshold independently of whether the comment is toxic.
 
 **Possible research questions:**
-* What is toxicity, hate speech, insult, etc and how are they related? (Create an ontology of these terms)
+* What is toxicity, hate speech, insult, etc and how are they related? (Create an ontology (mindmap) of these terms)
 * Can we cluster typical hate speech patterns? (Use BERT embeddings to visualize)
 * What groups of comments or specific terms (race, sexuality, religion) are most frequent in hate speech?
 * What is the unintended bias in such groups/terms?
