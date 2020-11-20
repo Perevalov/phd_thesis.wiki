@@ -40,7 +40,7 @@ We use one dataset to ensure we use the same definition for toxicity because the
 * [Language Agnostic Hate Speech Detection](https://dl.acm.org/doi/abs/10.1145/3397271.3401447)
 * [Deep Learning Models for Multilingual Hate Speech Detection](https://arxiv.org/abs/2004.06465)
 * [Multilingual and Multi-Aspect Hate Speech Analysis](https://arxiv.org/abs/1908.11049)
-* [Toxic, Hateful, Offensive or Abusive? What Are We Really Classifying? An Empirical Analysis of Hate Speech Datasets](https://www.aclweb.org/anthology/2020.lrec-1.838.pdf)
+* [Toxic, Hateful, Offensive, or Abusive? What Are We Really Classifying? An Empirical Analysis of Hate Speech Datasets](https://www.aclweb.org/anthology/2020.lrec-1.838.pdf)
 
 
 Offensive language incorporates: hate speech, toxic speech, cyberbullying.
