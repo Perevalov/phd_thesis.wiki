@@ -42,6 +42,9 @@ We use one dataset to ensure we use the same definition for toxicity because the
 * [Multilingual and Multi-Aspect Hate Speech Analysis](https://arxiv.org/abs/1908.11049)
 * [Toxic, Hateful, Offensive, or Abusive? What Are We Really Classifying? An Empirical Analysis of Hate Speech Datasets](https://www.aclweb.org/anthology/2020.lrec-1.838.pdf)
 
+**Future work:**
+* Multilinguality
+* Linked data (wikification/depersonification)
 
 Offensive language incorporates: hate speech, toxic speech, cyberbullying.
 
