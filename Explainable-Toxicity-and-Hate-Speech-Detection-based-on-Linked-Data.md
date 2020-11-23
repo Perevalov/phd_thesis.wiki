@@ -41,6 +41,9 @@ We use one dataset to ensure we use the same definition for toxicity because the
 * [Deep Learning Models for Multilingual Hate Speech Detection](https://arxiv.org/abs/2004.06465)
 * [Multilingual and Multi-Aspect Hate Speech Analysis](https://arxiv.org/abs/1908.11049)
 * [Toxic, Hateful, Offensive, or Abusive? What Are We Really Classifying? An Empirical Analysis of Hate Speech Datasets](https://www.aclweb.org/anthology/2020.lrec-1.838.pdf)
+* [Impact of Politically Biased Data on Hate Speech Classification](https://www.aclweb.org/anthology/2020.alw-1.7.pdf)
+* [Explaining Offensive Language Detection](https://jlcl.org/content/2-allissues/1-heft1-2020/jlcl_2020-1.pdf#page=39)
+* [Hate and Toxic Speech Detection in the Context of Covid-19 Pandemicusing XAI: Ongoing Applied Research](https://openreview.net/pdf?id=7HP_0BgVX7v)
 
 **Future work:**
 * Multilinguality
@@ -49,3 +52,6 @@ We use one dataset to ensure we use the same definition for toxicity because the
 Offensive language incorporates: hate speech, toxic speech, cyberbullying.
 
 Use linked data to replace entities with types to make typical templates of hate speech.
+
+**Storyline:**
+*
