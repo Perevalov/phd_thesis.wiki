@@ -59,10 +59,19 @@ Use linked data to replace entities with types to make typical templates of hate
 * FP difference, FN difference
 * Pinned AUC, pAUC difference
 
-**Storyline:**
+**Storyline 1:**
 
 1. We need to know what are we understand by toxic, threat, insult, etc. [16]
 2. How are these classes of offensive language are related to each other (ontology)
 3. Prove hierarchy level of each class by measuring avg distance within the cluster
 4. Show which words have a big effect on the result using LIME etc.
 5. Create a system that assigns the text to the categories of offensive language and explains why.
+
+**Storyline 2:**
+
+1. The unintended bias often depends on the lack of context In the comment;
+2. We can try to enrich comments with context by using generative models (GPT-2);
+3. Enrich comments which length is less than the median in the dataset. with different gpt models?;
+4. Measure target metrics;
+5. Analyze results;
+6. Make conclusions.
