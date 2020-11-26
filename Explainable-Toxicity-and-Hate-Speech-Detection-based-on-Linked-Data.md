@@ -53,6 +53,12 @@ Offensive language incorporates: hate speech, toxic speech, cyberbullying.
 
 Use linked data to replace entities with types to make typical templates of hate speech.
 
+**Metrics:**
+* AUC
+* False Positive Rate, False Negative Rate
+* FP difference, FN difference
+* Pinned AUC, pAUC difference
+
 **Storyline:**
 
 1. We need to know what are we understand by toxic, threat, insult, etc. [16]
