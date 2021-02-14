@@ -12,7 +12,9 @@ Welcome to the Ph.D. Thesis wiki!
 * On the features of human-chatbot interaction via text and voice interfaces
 * QA for people with disabilities: combine existing sign language recognition techniques with simple question answering;
 * Context Question Answering: create a component that builds a small knowledge graph based on geographical location to answer a question;
-* Answer text style transfer: given a "neutral" answer text-transform it to formal, informal, etc. style.
+* Answer text style transfer: given a "neutral" answer text-transform it to formal, informal, etc. style;
+* A Comprehensive QA: Incorporating context and multimodal data to answer a question;
+* Complex Question Answering System.
 
 ## Competitions
 
