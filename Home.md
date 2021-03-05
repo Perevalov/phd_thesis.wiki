@@ -8,7 +8,7 @@ Welcome to the Ph.D. Thesis wiki!
 * [Improving Machine Translation with NEL](https://github.com/Perevalov/phd_thesis/wiki/NEL-for-Russian)
 * [An AutoML system for text classification](https://github.com/Perevalov/phd_thesis/wiki/AutoML-Text-Classification)
 * [Explainable toxicity and hate speech detection based on linked data](https://github.com/Perevalov/phd_thesis/wiki/Explainable-Toxicity-and-Hate-Speech-Detection-based-on-Linked-Data)
-* Identifying labeling errors in data via question embeddings visualization and analysis
+* Automatic labeling errors detection and correction in text classification datasets
 * On the features of human-chatbot interaction via text and voice interfaces
 * QA for people with disabilities: combine existing sign language recognition techniques with simple question answering;
 * Context Question Answering: create a component that builds a small knowledge graph based on geographical location to answer a question;
