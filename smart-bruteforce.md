@@ -1,0 +1,3 @@
+## Introduction
+
+As the majority of the KBQA system work under the paradigm of understanding a user's question and transforming it into a query to a structured knowledge base, there is a huge bottleneck that arises w.r.t the syntax of the queries. Even having one query language (SPARQL), its application to different KBs may change the query structure due to slightly different data models. We propose a smart-brute force approach that detects a subject entity and among all of its entities area (up to 3-hops) validates the possible answer with expected answer type classification and textual answer validation components.
