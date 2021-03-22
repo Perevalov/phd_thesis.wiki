@@ -14,7 +14,7 @@ Welcome to the Ph.D. Thesis wiki!
 * Context Question Answering: create a component that builds a small knowledge graph based on geographical location to answer a question;
 * Answer text style transfer: given a "neutral" answer text-transform it to formal, informal, etc. style;
 * A Comprehensive QA: Incorporating context and multimodal data to answer a question;
-* Searching answers based on smart brute-force;
+* [Searching answers for natural language questions with smart brute-force](https://github.com/Perevalov/phd_thesis/wiki/smart-bruteforce);
 * Complex Question Answering System.
 
 ## PhD Topic Ideas
