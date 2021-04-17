@@ -25,3 +25,10 @@ Welcome to the Ph.D. Thesis wiki!
 ## Competitions
 
 * [SeMantic AnsweR Type prediction task ](https://smart-task.github.io/). [Repository](https://github.com/Perevalov/iswc-classification)
+
+## Papers to read
+
+* https://arxiv.org/abs/2104.05832
+* https://arxiv.org/abs/2104.01569
+* https://arxiv.org/abs/2104.00369
+* https://ieeexplore.ieee.org/abstract/document/9382993
