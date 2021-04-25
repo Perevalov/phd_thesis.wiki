@@ -9,7 +9,7 @@ Welcome to the Ph.D. Thesis wiki!
 * [An AutoML system for text classification](https://github.com/Perevalov/phd_thesis/wiki/AutoML-Text-Classification)
 * [Explainable toxicity and hate speech detection based on linked data](https://github.com/Perevalov/phd_thesis/wiki/Explainable-Toxicity-and-Hate-Speech-Detection-based-on-Linked-Data)
 * Multilingual Question Answering Dataset
-* Automatic labeling errors detection and correction in text classification datasets
+* [BERT-Based Outlier Detection for Text Classification Datasets](https://github.com/Perevalov/phd_thesis/wiki/bert-based-outlier-detection)
 * [On the features of human-chatbot interaction via text and voice interfaces](https://github.com/Perevalov/phd_thesis/wiki/human-chatbot-interaction)
 * QA for people with disabilities: combine existing sign language recognition techniques with simple question answering;
 * Context Question Answering: create a component that builds a small knowledge graph based on geographical location to answer a question;
