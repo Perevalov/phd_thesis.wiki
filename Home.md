@@ -8,6 +8,7 @@ Welcome to the Ph.D. Thesis wiki!
 * [Improving Machine Translation with NEL](https://github.com/Perevalov/phd_thesis/wiki/NEL-for-Russian)
 * [An AutoML system for text classification](https://github.com/Perevalov/phd_thesis/wiki/AutoML-Text-Classification)
 * [Explainable toxicity and hate speech detection based on linked data](https://github.com/Perevalov/phd_thesis/wiki/Explainable-Toxicity-and-Hate-Speech-Detection-based-on-Linked-Data)
+* Multilingual Question Answering Dataset
 * Automatic labeling errors detection and correction in text classification datasets
 * [On the features of human-chatbot interaction via text and voice interfaces](https://github.com/Perevalov/phd_thesis/wiki/human-chatbot-interaction)
 * QA for people with disabilities: combine existing sign language recognition techniques with simple question answering;
@@ -15,7 +16,7 @@ Welcome to the Ph.D. Thesis wiki!
 * Answer text style transfer: given a "neutral" answer text-transform it to formal, informal, etc. style;
 * A Comprehensive QA: Incorporating context and multimodal data to answer a question;
 * [Searching answers for natural language questions with smart brute-force](https://github.com/Perevalov/phd_thesis/wiki/smart-bruteforce);
-* Complex Question Answering System.
+* Complex Question Answering Dataset.
 * Mitigating the Impact of Visual Speech Recognition (Lip Reading) Errors on Question Answering Over Knowledge Graphs
 
 ## PhD Topic Ideas
