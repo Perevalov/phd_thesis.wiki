@@ -22,13 +22,13 @@ Welcome to the Ph.D. Thesis wiki!
 ## PhD Topic Ideas
 
 * Methods to enhance the accessibility of question-answering systems
- * Multilinguality
- * Multimodality (+ sing language recognition)
- * User interaction analysis
+  * Multilinguality
+  * Multimodality (+ sing language recognition)
+  * User interaction analysis
 * Generalized question answering over knowledge graphs
- * Non-template based approach
- * Not limited to specific questions
- * Optimized by EAT prediction, Answer Validation, etc.
+  * Non-template based approach
+  * Not limited to specific questions
+  * Optimized by EAT prediction, Answer Validation, etc.
 
 ## Competitions
 
