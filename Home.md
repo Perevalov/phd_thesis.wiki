@@ -16,6 +16,7 @@ Welcome to the Ph.D. Thesis wiki!
 * A Comprehensive QA: Incorporating context and multimodal data to answer a question;
 * [Searching answers for natural language questions with smart brute-force](https://github.com/Perevalov/phd_thesis/wiki/smart-bruteforce);
 * Complex Question Answering System.
+* Mitigating the Impact of Visual Speech Recognition (Lip Reading) Errors on Question Answering Over Knowledge Graphs
 
 ## PhD Topic Ideas
 
