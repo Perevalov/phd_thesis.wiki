@@ -1,0 +1,6 @@
+* [QA on RDF data cubes PhD thesis](https://github.com/Perevalov/phd_thesis/wiki/)
+* [Cross-lingual Meta-Transfer Learning Adaptation](https://arxiv.org/pdf/2104.09696.pdf)
+* [Complex Knowledge Base Question Answeringvia Meta Reinforcement Learning](https://www.aclweb.org/anthology/2020.emnlp-main.469.pdf)
+* [XLORE2: Large-scale Cross-lingual Knowledge Graph Construction and Application](https://direct.mit.edu/dint/article/1/1/77/9977/XLORE2-Large-scale-Cross-lingual-Knowledge-Graph)
+* [Improved Neural Relation Detection for Knowledge Base Question Answering](https://www.aclweb.org/anthology/P17-1053.pdf)
+* [Generating and Evaluating Explanations for QuestionAnswering Systems over Knowledge Graph](https://www.aclweb.org/anthology/2020.intexsempar-1.1.pdf)
