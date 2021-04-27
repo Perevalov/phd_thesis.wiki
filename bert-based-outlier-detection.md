@@ -1,4 +1,5 @@
 **Related Work:**
+* [Training and Prediction Data Discrepancies: Challenges of TextClassification with Noisy, Historical Data](http://noisy-text.github.io/2018/pdf/W-NUT201814.pdf)
 * [Matrix Factorization Method (not related to us a lot)](https://epubs.siam.org/doi/pdf/10.1137/1.9781611974973.55)
 * [Similarity Based Method -- text classification](https://www.researchsquare.com/article/rs-14740/v1)
 * [Fuzzy K-means based Method -- text classification](https://link.springer.com/content/pdf/10.1007/s13748-018-0165-5.pdf)
