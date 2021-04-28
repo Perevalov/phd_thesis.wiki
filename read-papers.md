@@ -1,4 +1,4 @@
-* [QA on RDF data cubes PhD thesis](https://github.com/Perevalov/phd_thesis/wiki/)
+* [QA on RDF data cubes PhD thesis](https://ul.qucosa.de/api/qucosa%3A74242/attachment/ATT-0/)
 * [Cross-lingual Meta-Transfer Learning Adaptation](https://arxiv.org/pdf/2104.09696.pdf)
 * [Complex Knowledge Base Question Answeringvia Meta Reinforcement Learning](https://www.aclweb.org/anthology/2020.emnlp-main.469.pdf)
 * [XLORE2: Large-scale Cross-lingual Knowledge Graph Construction and Application](https://direct.mit.edu/dint/article/1/1/77/9977/XLORE2-Large-scale-Cross-lingual-Knowledge-Graph)
