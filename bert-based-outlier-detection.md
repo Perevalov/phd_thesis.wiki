@@ -6,6 +6,9 @@
 * https://dl.acm.org/doi/10.1145/3399712
 * https://epubs.siam.org/doi/pdf/10.1137/1.9781611974973.55
 * https://assets.researchsquare.com/files/rs-14740/v1/manuscript.pdf
+* https://www.aclweb.org/anthology/P19-1398.pdf
+* https://www.aclweb.org/anthology/2021.eacl-main.296.pdf
+* https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9347460
 
 **Datasets:**
 * BBC Dataset
