@@ -9,6 +9,9 @@
 * https://www.aclweb.org/anthology/P19-1398.pdf
 * https://www.aclweb.org/anthology/2021.eacl-main.296.pdf
 * https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9347460
+* http://www.godbole.net/shantanu/pubs/howmuchnoise-icdm07.pdf
+* https://www.researchgate.net/publication/350719885_Harmless_label_noise_and_informative_soft-labels_in_supervised_classification
+* https://www.researchgate.net/publication/305279528_Label_Noise_Correction_Methods
 
 **Datasets:**
 * BBC Dataset
