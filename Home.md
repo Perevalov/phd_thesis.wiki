@@ -19,16 +19,24 @@ Welcome to the Ph.D. Thesis wiki!
 * Complex Question Answering Dataset.
 * Mitigating the Impact of Visual Speech Recognition (Lip Reading) Errors on Question Answering Over Knowledge Graphs
 
+## Minor research that supports the main goal
+
+* [Quantitative Language Analysis (Diversity, Complexity, Readability, etc.)]((https://github.com/Perevalov/phd_thesis/wiki/quantitative-analysis)
+
+
 ## PhD Topic Ideas
 
-* Methods to enhance the accessibility of question-answering systems
-  * Multilinguality
-  * Multimodality (+ sing language recognition)
-  * User interaction analysis
-* Generalized question answering over knowledge graphs
-  * Non-template based approach
-  * Not limited to specific questions
-  * Optimized by EAT prediction, Answer Validation, etc.
+**Methods to enhance the accessibility of question-answering systems**
+
+1. Aspects
+ * Multilinguality
+ * Multimodality (+ sing language recognition)
+ * User interaction analysis
+2. Levels
+ * Task Level
+ * QA system level
+ * Accessibility level
+
 
 ## Competitions
 
