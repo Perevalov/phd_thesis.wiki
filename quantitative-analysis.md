@@ -1,0 +1,1 @@
+* [Investigating Lexical Progression through Lexical Diversity Metrics in a Corpus of French L3](https://journals.openedition.org/discours/9950)
