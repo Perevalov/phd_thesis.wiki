@@ -21,7 +21,7 @@ Welcome to the Ph.D. Thesis wiki!
 
 ## Minor research that supports the main goal
 
-* [Quantitative Language Analysis (Diversity, Complexity, Readability, etc.)]((https://github.com/Perevalov/phd_thesis/wiki/quantitative-analysis)
+* [Quantitative Language Analysis (Diversity, Complexity, Readability, etc.)](https://github.com/Perevalov/phd_thesis/wiki/quantitative-analysis)
 
 
 ## PhD Topic Ideas
