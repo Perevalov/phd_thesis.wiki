@@ -1,1 +1,2 @@
 * [Investigating Lexical Progression through Lexical Diversity Metrics in a Corpus of French L3](https://journals.openedition.org/discours/9950)
+* [Assessment of reading difficulty levels in Russian academic texts: Approaches and metrics](https://www.researchgate.net/publication/324583915_Assessment_of_reading_difficulty_levels_in_Russian_academic_texts_Approaches_and_metrics)
