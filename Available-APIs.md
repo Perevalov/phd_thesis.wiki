@@ -1,4 +1,4 @@
-## Answer type classifier
+## Answer Type Classifier
 
 Deployed on `docker10`
 
@@ -9,6 +9,12 @@ OpenAPI: [http://webengineering.ins.hs-anhalt.de:41066/apidocs/](http://webengin
 Deployed on `docker10`
 
 OpenAPI: [http://webengineering.ins.hs-anhalt.de:41003/docs](http://webengineering.ins.hs-anhalt.de:41003/docs)
+
+## LinguaF 
+
+Deployed on `docker10`
+
+OpenAPI: [http://webengineering.ins.hs-anhalt.de:41008/docs](http://webengineering.ins.hs-anhalt.de:41008/docs)
 
 ## MLflow
 
