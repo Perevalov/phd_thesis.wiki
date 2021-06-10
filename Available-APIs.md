@@ -2,13 +2,19 @@
 
 Deployed on `docker10`
 
-Documentation here: [http://webengineering.ins.hs-anhalt.de:41066/apidocs/](http://webengineering.ins.hs-anhalt.de:41066/apidocs/)
+OpenAPI: [http://webengineering.ins.hs-anhalt.de:41066/apidocs/](http://webengineering.ins.hs-anhalt.de:41066/apidocs/)
+
+## Answer Validation Classifier
+
+Deployed on `docker10`
+
+OpenAPI: [http://webengineering.ins.hs-anhalt.de:41003/docs](http://webengineering.ins.hs-anhalt.de:41003/docs)
 
 ## MLflow
 
-Deployed on `10.144.43.12`
+Deployed on `docker10`
 
-Access: [http://webengineering.ins.hs-anhalt.de:41250](http://webengineering.ins.hs-anhalt.de:41250)
+Access: [http://webengineering.ins.hs-anhalt.de:41004](http://webengineering.ins.hs-anhalt.de:41004/)
 
 ## RuSpot NEL tool
 
