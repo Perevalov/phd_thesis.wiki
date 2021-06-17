@@ -1,3 +1,9 @@
+## Web Engineering Demo Platform
+
+Deployed on `docker10`
+
+The link: http://webengineering.ins.hs-anhalt.de:41009
+
 ## Answer Type Classifier
 
 Deployed on `docker10`
