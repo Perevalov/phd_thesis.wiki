@@ -2,6 +2,7 @@
 
 * `41001-41019` -- Web UIs
 * `41020-41039` -- Backend Services
+* `41040-41049` -- Directory Listings
 * `41080-41089` -- Tensorflow Serving Models
 
 ## Web Engineering Demo Platform
