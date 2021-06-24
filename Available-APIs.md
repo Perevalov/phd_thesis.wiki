@@ -1,6 +1,7 @@
 ## Port Selection Convention
 
-* `41001-41009` -- Web UI 
+* `41001-41019` -- Web UI
+* `41020-41039` -- Backend Services
 * `41080-41089` -- Tensorflow Serving
 
 ## Web Engineering Demo Platform
