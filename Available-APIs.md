@@ -1,3 +1,8 @@
+## Port Selection Convention
+
+* `41001-41009` -- Web UI 
+* `41080-41089` -- Tensorflow Serving
+
 ## Web Engineering Demo Platform
 
 Deployed on `docker10`
