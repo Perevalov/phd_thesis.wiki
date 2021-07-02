@@ -16,6 +16,7 @@ The link: http://webengineering.ins.hs-anhalt.de:41009
 Deployed on `docker10`
 
 OpenAPI: [http://webengineering.ins.hs-anhalt.de:41066/apidocs/](http://webengineering.ins.hs-anhalt.de:41066/apidocs/)
+OpenAPI: http://webengineering.ins.hs-anhalt.de:41020/docs/
 
 ## Answer Validation Classifier
 
