@@ -18,6 +18,7 @@ Welcome to the Ph.D. Thesis wiki!
 * [Searching answers for natural language questions with smart brute-force](https://github.com/Perevalov/phd_thesis/wiki/smart-bruteforce);
 * Complex Question Answering Dataset.
 * Mitigating the Impact of Visual Speech Recognition (Lip Reading) Errors on Question Answering Over Knowledge Graphs
+* OKQB ([O-Cube], Open Knowledge graph Question answering Benchmark) 
 
 ## Minor research that supports the main goal
 
