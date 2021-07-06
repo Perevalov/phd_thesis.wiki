@@ -51,3 +51,7 @@ Request example: `curl -G "http://docker10.ins.hs-anhalt.de:9999/gSolve/" --data
 ## Ask Platypus QA system (UI only)
 
 `https://askplatyp.us/`
+
+## Internal tools
+
+* `code-server` localhost:9090
