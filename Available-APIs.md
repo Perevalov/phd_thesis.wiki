@@ -55,3 +55,4 @@ Request example: `curl -G "http://docker10.ins.hs-anhalt.de:9999/gSolve/" --data
 ## Internal tools
 
 * `code-server` localhost:9090
+* `jupyter-notebook` localhost:8080
