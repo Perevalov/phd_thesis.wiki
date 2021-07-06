@@ -3,7 +3,17 @@
 * `41001-41019` -- Web UIs
 * `41020-41039` -- Backend Services
 * `41040-41049` -- Directory Listings
+* `41050-41059` -- DBMSs
 * `41080-41089` -- Tensorflow Serving Models
+
+
+## Postgres
+
+Host `docker10`
+
+Port `41006`
+
+TODO: change port
 
 ## Web Engineering Demo Platform
 
