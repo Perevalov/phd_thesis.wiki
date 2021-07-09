@@ -13,7 +13,9 @@ Host `docker10`
 
 Port `41050`
 
-TODO: change port
+## Elasticsearch
+
+Port `41051` / `9400`
 
 ## Web Engineering Demo Platform
 
