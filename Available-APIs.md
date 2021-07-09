@@ -55,6 +55,9 @@ Deployed on `docker10`
 Documentation here: [http://webengineering.ins.hs-anhalt.de:41001/apidocs/](http://webengineering.ins.hs-anhalt.de:41001/apidocs/)
 
 ## Internal tools
+### RuBQ KGQA Baseline
+
+localhost:9999
 
 ### code-server
 
