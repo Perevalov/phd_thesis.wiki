@@ -46,6 +46,8 @@ Welcome to the Ph.D. Thesis wiki!
 
 ## [Read papers](https://github.com/Perevalov/phd_thesis/wiki/read-papers)
 
+* https://arxiv.org/pdf/2107.03374.pdf
+* https://arxiv.org/pdf/2107.02331.pdf
 * Improving Question Answering over Knowledge Base with External Linguistic Knowledge
 * Urdu QA: Question Answering System for Urdu Language
 * https://ieeexplore.ieee.org/document/7772300
