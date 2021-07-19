@@ -2,4 +2,4 @@ Main findings while transforming SPARQL from DBpedia to Wikidata:
 * no data available in Wikidata
 * ambiguous answer e.g. Who owns Aldi? (founder or subsidiary)
 * sometimes complex structure of Wikidata ontology (e.g. medical industry)
-* strange queries e.g. When is the movie Worst Case Scenario going to be in cinemas in the Netherlands? -- the country was matched by string for some reason
+* strange queries e.g. When is the movie Worst Case Scenario going to be in cinemas in the Netherlands? -- the country was matched by string for some reason. Also not enough information can be given.
