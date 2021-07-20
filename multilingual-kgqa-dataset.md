@@ -6,3 +6,4 @@ Main findings while transforming SPARQL from DBpedia to Wikidata:
 * very strange translations: Quale società sussidiaria di TUI Travel serve sia Dortmund che Dublino? (but in the english Glasgow and Dublin)
 * Question: "Who is the youngest player in the Premier League?" retrieves an answer for "Who WAS"
 * Very complex queries with retrieving units (meter/feet) id 174 train
+* Id 182 train, the question is about "producer" but the "director" in the query
