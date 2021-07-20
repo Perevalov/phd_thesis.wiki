@@ -75,5 +75,9 @@ localhost:9999
 
 ### elasticsearch
 
-localhost:9400
+localhost:9400 | 41051
+
+### mongodb
+
+localhost:41052
 
