@@ -5,3 +5,4 @@ Main findings while transforming SPARQL from DBpedia to Wikidata:
 * strange queries e.g. When is the movie Worst Case Scenario going to be in cinemas in the Netherlands? -- the country was matched by string for some reason. Also not enough information can be given.
 * very strange translations: Quale società sussidiaria di TUI Travel serve sia Dortmund che Dublino? (but in the english Glasgow and Dublin)
 * Question: "Who is the youngest player in the Premier League?" retrieves an answer for "Who WAS"
+* Very complex queries with retrieving units (meter/feet) id 174 train
