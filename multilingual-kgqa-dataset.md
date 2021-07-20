@@ -7,3 +7,4 @@ Main findings while transforming SPARQL from DBpedia to Wikidata:
 * Question: "Who is the youngest player in the Premier League?" retrieves an answer for "Who WAS"
 * Very complex queries with retrieving units (meter/feet) id 174 train
 * Id 182 train, the question is about "producer" but the "director" in the query
+* Id 185 train, the question is about breeds of the german shepherd (subclasses of the breed) but the query is about instances of such breed
