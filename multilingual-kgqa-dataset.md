@@ -8,3 +8,4 @@ Main findings while transforming SPARQL from DBpedia to Wikidata:
 * Very complex queries with retrieving units (meter/feet) id 174 train, id 186 train
 * Id 182 train, the question is about "producer" but the "director" in the query
 * Id 185 train, the question is about breeds of the german shepherd (subclasses of the breed) but the query is about instances of such breed
+* Ambiguity: "Who is the heaviest player of the Chicago Bulls?" in the history or now?
