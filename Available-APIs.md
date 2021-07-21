@@ -1,10 +1,14 @@
-## Port Selection Convention
+# Port Selection Convention
 
 * `41001-41019` -- Web UIs
 * `41020-41039` -- Backend Services
 * `41040-41049` -- Directory Listings
 * `41050-41059` -- DBMSs
 * `41080-41089` -- Tensorflow Serving Models
+
+## QA systems Wrapper
+
+Host `docker10` Port `41021`
 
 ## DeepPavlov Server
 
@@ -58,30 +62,30 @@ Deployed on `docker10`
 
 Documentation here: [http://webengineering.ins.hs-anhalt.de:41001/apidocs/](http://webengineering.ins.hs-anhalt.de:41001/apidocs/)
 
-## Internal tools
-### RuBQ KGQA Baseline
+# Internal tools
+## RuBQ KGQA Baseline
 
 localhost:9998
 
-### code-server
+## code-server
 
 localhost:9090
 
-### jupyter-notebook
+## jupyter-notebook
 
 localhost:8080
 
-### gAnswer
+## gAnswer
 
 localhost:9999
 
 `curl -G "http://localhost:9999/gSolve/" --data-urlencode 'data={"question":"Where was Barack Obama born"}'`
 
-### elasticsearch
+## elasticsearch
 
 localhost:9400 | 41051
 
-### mongodb
+## mongodb
 
 localhost:41052
 
