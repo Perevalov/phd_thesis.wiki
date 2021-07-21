@@ -46,6 +46,7 @@ Welcome to the Ph.D. Thesis wiki!
 
 ## [Read papers](https://github.com/Perevalov/phd_thesis/wiki/read-papers)
 
+* https://research.google/pubs/pub50504/
 * https://arxiv.org/pdf/2107.03374.pdf
 * https://arxiv.org/pdf/2107.02331.pdf
 * Improving Question Answering over Knowledge Base with External Linguistic Knowledge
