@@ -10,6 +10,10 @@
 
 Host `docker10` Port `41021`
 
+## TeBaQA
+
+`curl -X POST https://tebaqa.demos.dice-research.org/qa-simple --data "query=Where was Angela Merkel born?&lang=en"`
+
 ## DeepPavlov Server
 
 Host `docker11`
