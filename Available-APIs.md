@@ -6,6 +6,10 @@
 * `41050-41059` -- DBMSs
 * `41080-41089` -- Tensorflow Serving Models
 
+## DeepPavlov Server
+
+Host `docker11`
+Port `41120`
 
 ## Postgres
 
