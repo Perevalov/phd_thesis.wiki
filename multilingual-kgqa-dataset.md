@@ -10,3 +10,4 @@ Main findings while transforming SPARQL from DBpedia to Wikidata:
 * Id 185 train, the question is about breeds of the german shepherd (subclasses of the breed) but the query is about instances of such breed
 * Ambiguity: "Who is the heaviest player of the Chicago Bulls?" in the history or now?
 * Id 212 train, the question is about developers but founders are used
+* Id 216 train, dbpedia meters wikidata feets
