@@ -11,3 +11,4 @@ Main findings while transforming SPARQL from DBpedia to Wikidata:
 * Ambiguity: "Who is the heaviest player of the Chicago Bulls?" in the history or now?
 * Id 212 train, the question is about developers but founders are used
 * Id 216 train, dbpedia meters wikidata feets
+* Id 305 train test2 at the end??
