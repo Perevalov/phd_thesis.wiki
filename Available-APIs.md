@@ -6,6 +6,11 @@
 * `41050-41059` -- DBMSs
 * `41080-41089` -- Tensorflow Serving Models
 
+## GSoC Jayesh
+
+* RDF-Viz: https://webengineering.ins.hs-anhalt.de:41022 (try with path /visualize/example)
+* Chatbot: https://webengineering.ins.hs-anhalt.de:41023 (POST /webhook)
+
 ## QA systems Wrapper
 
 Host `docker10` Port `41021`
