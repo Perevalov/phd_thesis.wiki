@@ -4,6 +4,7 @@
 * `41020-41039` -- Backend Services
 * `41040-41049` -- Directory Listings
 * `41050-41059` -- DBMSs
+* `41060-41069` -- Qanary Components
 * `41080-41089` -- Tensorflow Serving Models
 
 ## GSoC Jayesh
