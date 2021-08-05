@@ -46,7 +46,7 @@ Welcome to the Ph.D. Thesis wiki!
 * [SeMantic AnsweR Type prediction task ](https://smart-task.github.io/). [Repository](https://github.com/Perevalov/iswc-classification)
 
 ## [Read papers](https://github.com/Perevalov/phd_thesis/wiki/read-papers)
-
+* https://arxiv.org/pdf/2006.07264.pdf
 * https://research.google/pubs/pub50504/
 * https://arxiv.org/pdf/2107.03374.pdf
 * https://arxiv.org/pdf/2107.02331.pdf
