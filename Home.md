@@ -19,7 +19,7 @@ Welcome to the Ph.D. Thesis wiki!
 * Complex Question Answering Dataset.
 * Mitigating the Impact of Visual Speech Recognition (Lip Reading) Errors on Question Answering Over Knowledge Graphs
 * [OKQB ([O-Cube], Open Knowledge graph Question answering Benchmark)](https://github.com/Perevalov/phd_thesis/wiki/open-kgqa-benchmark)
-* Who is still alive? Survey on Question Answering Systems over Knowledge Graphs
+* [Survey on Multilingual Question Answering Systems over Knowledge Graphs](https://github.com/Perevalov/phd_thesis/wiki/survey-on-mqa)
 * Influence of spelling mistakes on Question Answering over Knowledge Graphs
 
 ## Minor research that supports the main goal
