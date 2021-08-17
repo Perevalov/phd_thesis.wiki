@@ -11,6 +11,7 @@
 
 * RDF-Viz: https://webengineering.ins.hs-anhalt.de:41022 (try with path /visualize/example)
 * Chatbot: https://webengineering.ins.hs-anhalt.de:41023 (POST /webhook)
+* UI: https://webengineering.ins.hs-anhalt.de:41019
 
 ## QA systems Wrapper
 
