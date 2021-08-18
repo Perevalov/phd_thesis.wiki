@@ -33,13 +33,10 @@ Welcome to the Ph.D. Thesis wiki!
 
 1. Aspects
  * Multilinguality
- * Multimodality (+ sing language recognition)
- * User interaction analysis
 2. Levels
  * Task Level
  * QA system level
  * Accessibility level
-
 
 ## Competitions
 
