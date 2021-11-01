@@ -21,6 +21,7 @@ Welcome to the Ph.D. Thesis wiki!
 * [OKQB ([O-Cube], Open Knowledge graph Question answering Benchmark)](https://github.com/Perevalov/phd_thesis/wiki/open-kgqa-benchmark)
 * [Survey on Multilingual Question Answering Systems over Knowledge Graphs](https://github.com/Perevalov/phd_thesis/wiki/survey-on-mqa)
 * Influence of spelling mistakes on Question Answering over Knowledge Graphs
+* Sem ML - a platform for tracking ML experiments in semantic web style
 
 ## Minor research that supports the main goal
 
