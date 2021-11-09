@@ -27,6 +27,8 @@ Welcome to the Ph.D. Thesis wiki!
 
 * [Quantitative Language Analysis (Diversity, Complexity, Readability, etc.)](https://github.com/Perevalov/phd_thesis/wiki/quantitative-analysis)
 
+## Project Ideas
+* (Domain Agnostic) Question Answering over Corporate Hypertexts
 
 ## PhD Topic Ideas
 
