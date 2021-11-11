@@ -23,6 +23,7 @@ Welcome to the Ph.D. Thesis wiki!
 * Influence of spelling mistakes on Question Answering over Knowledge Graphs
 * Sem ML - a platform for tracking ML experiments in semantic web style
 * The role of the domination of the indigenous language in intercultural relations (within a single state)
+* Interactive map for statistics of languages for different NLP tasks
 
 ## Minor research that supports the main goal
 
