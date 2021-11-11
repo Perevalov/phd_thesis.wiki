@@ -22,6 +22,7 @@ Welcome to the Ph.D. Thesis wiki!
 * [Survey on Multilingual Question Answering Systems over Knowledge Graphs](https://github.com/Perevalov/phd_thesis/wiki/survey-on-mqa)
 * Influence of spelling mistakes on Question Answering over Knowledge Graphs
 * Sem ML - a platform for tracking ML experiments in semantic web style
+* The role of the domination of the indigenous language in intercultural relations (within a single state)
 
 ## Minor research that supports the main goal
 
