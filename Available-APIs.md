@@ -7,6 +7,10 @@
 * `41060-41069` -- Qanary Components
 * `41080-41089` -- Tensorflow Serving Models
 
+## SMART 2021 Prediction API
+
+* https://webengineering.ins.hs-anhalt.de:41024/docs
+
 ## GSoC Jayesh
 
 * RDF-Viz: https://webengineering.ins.hs-anhalt.de:41022 (try with path /visualize/example)
