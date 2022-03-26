@@ -5,7 +5,7 @@ Welcome to the Ph.D. Thesis wiki!
 * [Master thesis](https://github.com/Perevalov/phd_thesis/wiki/Master-Thesis)
 * [Benchmarking RuBQ](https://github.com/Perevalov/phd_thesis/wiki/Benchmarking-RuBQ)
 * [Improving QA via answer type classification](https://github.com/Perevalov/phd_thesis/wiki/Improving-QA-quality-via-answer-type-classification)
-* [Improving Machine Translation with NEL](https://github.com/Perevalov/phd_thesis/wiki/NEL-for-Russian)
+* [Improving Machine Translation with NEL](https://github.com/Perevalov/phd_thesis/wiki/Improving-End-To-End-Machine-Translation-Engines-with-Linked-Data)
 * [An AutoML system for text classification](https://github.com/Perevalov/phd_thesis/wiki/AutoML-Text-Classification)
 * [Explainable toxicity and hate speech detection based on linked data](https://github.com/Perevalov/phd_thesis/wiki/Explainable-Toxicity-and-Hate-Speech-Detection-based-on-Linked-Data)
 * [Multilingual Question Answering Dataset](https://github.com/Perevalov/phd_thesis/wiki/multilingual-kgqa-dataset)
@@ -26,6 +26,7 @@ Welcome to the Ph.D. Thesis wiki!
 * Interactive map for statistics of languages for different NLP tasks
 * Digital Language Divide in 2022. Where are we now?
 * [How people ask questions?](https://github.com/Perevalov/phd_thesis/wiki/how-people-ask-questions)
+* [Machine Translation for porting KGQA to the new languages](https://github.com/Perevalov/mkgqa)
 ## Minor research that supports the main goal
 
 * [Quantitative Language Analysis (Diversity, Complexity, Readability, etc.)](https://github.com/Perevalov/phd_thesis/wiki/quantitative-analysis)
