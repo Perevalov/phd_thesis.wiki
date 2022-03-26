@@ -25,7 +25,7 @@ Welcome to the Ph.D. Thesis wiki!
 * The role of the domination of the indigenous language in intercultural relations (within a single state)
 * Interactive map for statistics of languages for different NLP tasks
 * Digital Language Divide in 2022. Where are we now?
-
+* [How people ask questions?](https://github.com/Perevalov/phd_thesis/wiki/how-people-ask-questions)
 ## Minor research that supports the main goal
 
 * [Quantitative Language Analysis (Diversity, Complexity, Readability, etc.)](https://github.com/Perevalov/phd_thesis/wiki/quantitative-analysis)
