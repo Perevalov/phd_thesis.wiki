@@ -27,6 +27,8 @@ Welcome to the Ph.D. Thesis wiki!
 * Digital Language Divide in 2022. Where are we now?
 * [How people ask questions?](https://github.com/Perevalov/phd_thesis/wiki/how-people-ask-questions)
 * [Machine Translation for porting KGQA to the new languages](https://github.com/Perevalov/mkgqa)
+* A Review over the Applications of Question Answering and Semantic Search for Government
+
 ## Minor research that supports the main goal
 
 * [Quantitative Language Analysis (Diversity, Complexity, Readability, etc.)](https://github.com/Perevalov/phd_thesis/wiki/quantitative-analysis)
