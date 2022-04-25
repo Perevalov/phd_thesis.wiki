@@ -28,6 +28,8 @@ Welcome to the Ph.D. Thesis wiki!
 * [How people ask questions?](https://github.com/Perevalov/phd_thesis/wiki/how-people-ask-questions)
 * [Machine Translation for porting KGQA to the new languages](https://github.com/Perevalov/mkgqa)
 * A Review over the Applications of Question Answering and Semantic Search for Government
+* Current state/status of the national languages of Russia on the Web
+
 
 ## Minor research that supports the main goal
 
