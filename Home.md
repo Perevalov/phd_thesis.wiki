@@ -68,3 +68,4 @@ Welcome to the Ph.D. Thesis wiki!
 * https://www.isca-speech.org/archive/archive_papers/interspeech_2013/i13_0392.pdf
 * https://arxiv.org/abs/2201.09708
 * Cross-lingual Named Entity List Search via Transliteration
+* https://link.springer.com/article/10.1186/s40537-022-00631-1
