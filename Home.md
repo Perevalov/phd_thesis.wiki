@@ -71,3 +71,4 @@ Welcome to the Ph.D. Thesis wiki!
 * Cross-lingual Named Entity List Search via Transliteration
 * https://link.springer.com/article/10.1186/s40537-022-00631-1
 * https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9810255
+* https://krisztianbalog.com/files/ictir2022-kgqaeval.pdf
