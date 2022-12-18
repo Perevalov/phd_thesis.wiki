@@ -65,6 +65,8 @@ Welcome to the Ph.D. Thesis wiki!
 ## Optional TODOs
 
 * [ ] Adding endangered languages to QALD
+* [ ] Encapsulate SPARQL queries into classes in the Qanary Helpers lib
+* [ ] Make LinguaF multilingual
 
 ## [Read papers](https://github.com/Perevalov/phd_thesis/wiki/read-papers)
 * https://link.springer.com/article/10.1007/s10115-021-01609-w
