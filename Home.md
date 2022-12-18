@@ -54,6 +54,18 @@ Welcome to the Ph.D. Thesis wiki!
 
 * [SeMantic AnsweR Type prediction task ](https://smart-task.github.io/). [Repository](https://github.com/Perevalov/iswc-classification)
 
+## TODOs
+
+* [ ] Systematic Survey
+* [ ] Formalization with CPNs
+* [ ] Automatic pipeline construction with RDF descriptions
+* [ ] Query Builder (end-to-end w/ LM) or Answer Finder (w/ graph embeddings)
+* [ ] Evaluation using automatic pipeline construction and multiple languages
+
+## Optional TODOs
+
+* [ ] Adding endangered languages to QALD
+
 ## [Read papers](https://github.com/Perevalov/phd_thesis/wiki/read-papers)
 * https://link.springer.com/article/10.1007/s10115-021-01609-w
 * https://sigdial.org/sites/default/files/workshops/conference22/Proceedings/pdf/2021.sigdial-1.11.pdf
