@@ -87,3 +87,4 @@ Welcome to the Ph.D. Thesis wiki!
 * https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9810255
 * https://krisztianbalog.com/files/ictir2022-kgqaeval.pdf
 * https://ieeexplore.ieee.org/abstract/document/9893129
+* https://www.clinjournal.org/clinj/article/view/149
