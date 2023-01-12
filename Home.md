@@ -60,7 +60,7 @@ Welcome to the Ph.D. Thesis wiki!
 * [ ] Formalization with CPNs
 * [ ] Automatic pipeline construction with RDF descriptions
 * [ ] Query Builder (end-to-end w/ LM) or Answer Finder (w/ graph embeddings)
-* [ ] Evaluation using automatic pipeline construction and multiple languages
+* [ ] Evaluation using automatic pipeline construction and multiple languages (see plumber paper)
 
 ## Optional TODOs
 
