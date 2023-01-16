@@ -91,3 +91,4 @@ Welcome to the Ph.D. Thesis wiki!
 * https://dl.acm.org/doi/pdf/10.1145/3340531.3412017?casa_token=li-ZJAc17VwAAAAA:JNUwJFE_wkIZquS_IFn9Ym2rZ1bXiFG2nSsar1BM59a0CAJxkh-cDirJbO6cu__MHFpXxKHQhuDo
 * https://jens-lehmann.org/research-areas/question-answering/
 * https://link.springer.com/chapter/10.1007/978-3-030-92273-3_40
+* https://arxiv.org/pdf/2209.04994.pdf
