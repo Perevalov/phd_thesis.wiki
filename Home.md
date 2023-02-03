@@ -43,6 +43,8 @@ Welcome to the Ph.D. Thesis wiki!
 
 **Methods to enhance the accessibility of question-answering systems**
 
+**Efficient approaches to develop domain-specific multilingual Knowledge Graph Question Answering systems**
+
 1. Aspects
  * Multilinguality
 2. Levels
