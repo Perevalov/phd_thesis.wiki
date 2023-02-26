@@ -71,6 +71,7 @@ Welcome to the Ph.D. Thesis wiki!
 * [ ] Make LinguaF multilingual
 
 ## [Read papers](https://github.com/Perevalov/phd_thesis/wiki/read-papers)
+* https://www.snik.eu/public/bell-hrb.pdf
 * https://link.springer.com/article/10.1007/s10115-021-01609-w
 * https://sigdial.org/sites/default/files/workshops/conference22/Proceedings/pdf/2021.sigdial-1.11.pdf
 * https://sigdial.org/sites/default/files/workshops/conference22/Proceedings/pdf/2021.sigdial-1.58.pdf
