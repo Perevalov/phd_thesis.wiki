@@ -71,6 +71,7 @@ Welcome to the Ph.D. Thesis wiki!
 * [ ] Make LinguaF multilingual
 
 ## [Read papers](https://github.com/Perevalov/phd_thesis/wiki/read-papers)
+* https://aclanthology.org/2022.aacl-main.11.pdf
 * https://link.springer.com/chapter/10.1007/978-3-031-17189-5_2
 * https://www.vldb.org/pvldb/vol15/p3662-orogat.pdf
 * https://www.snik.eu/public/bell-hrb.pdf
