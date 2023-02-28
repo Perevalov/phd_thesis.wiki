@@ -100,3 +100,7 @@ Welcome to the Ph.D. Thesis wiki!
 * https://jens-lehmann.org/research-areas/question-answering/
 * https://link.springer.com/chapter/10.1007/978-3-030-92273-3_40
 * https://arxiv.org/pdf/2209.04994.pdf
+
+## Novel Mono-lingual KGQA approaches
+
+* TBD
