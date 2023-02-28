@@ -70,7 +70,8 @@ Welcome to the Ph.D. Thesis wiki!
 * [ ] Encapsulate SPARQL queries into classes in the Qanary Helpers lib
 * [ ] Make LinguaF multilingual
 
-## [Read papers](https://github.com/Perevalov/phd_thesis/wiki/read-papers)\
+## [Read papers](https://github.com/Perevalov/phd_thesis/wiki/read-papers)
+* https://www.sciencedirect.com/science/article/pii/S1532046422002775
 * https://www.clinjournal.org/clinj/article/view/149
 * http://ijckg.org/2022/papers/IJCKG_2022_paper_4771.pdf
 * https://aclanthology.org/2022.aacl-main.11.pdf
