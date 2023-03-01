@@ -71,6 +71,7 @@ Welcome to the Ph.D. Thesis wiki!
 * [ ] Make LinguaF multilingual
 
 ## [Read papers](https://github.com/Perevalov/phd_thesis/wiki/read-papers)
+* https://uwspace.uwaterloo.ca/bitstream/handle/10012/19120/Shi_Peng.pdf !!!
 * https://www.sciencedirect.com/science/article/pii/S1532046422002775
 * https://www.clinjournal.org/clinj/article/view/149
 * http://ijckg.org/2022/papers/IJCKG_2022_paper_4771.pdf
