@@ -105,3 +105,4 @@ Welcome to the Ph.D. Thesis wiki!
 ## Novel Mono-lingual KGQA approaches
 
 * https://www.sciencedirect.com/science/article/abs/pii/S0306457322003430
+* https://arxiv.org/pdf/2301.04752.pdf
