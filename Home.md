@@ -105,6 +105,8 @@ Welcome to the Ph.D. Thesis wiki!
 
 ## Novel Mono-lingual KGQA approaches
 
+* https://www.semantic-web-journal.net/system/files/swj3379.pdf
+* https://arxiv.org/pdf/2302.06466.pdf
 * https://www.sciencedirect.com/science/article/abs/pii/S0306457322003430
 * https://arxiv.org/pdf/2301.04752.pdf
 * https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10027777
