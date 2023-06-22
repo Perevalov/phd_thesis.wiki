@@ -119,3 +119,4 @@ Welcome to the Ph.D. Thesis wiki!
 * https://arxiv.org/pdf/2305.13972.pdf
 * https://dl.acm.org/doi/abs/10.1145/3576842.3589161
 * https://arxiv.org/pdf/2305.01750.pdf
+* https://link.springer.com/chapter/10.1007/978-3-031-30672-3_39#Sec12
