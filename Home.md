@@ -112,3 +112,4 @@ Welcome to the Ph.D. Thesis wiki!
 * https://www.sciencedirect.com/science/article/abs/pii/S0306457322003430
 * https://arxiv.org/pdf/2301.04752.pdf
 * https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10027777
+* https://arxiv.org/pdf/2305.19734.pdf
