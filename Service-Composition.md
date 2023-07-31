@@ -23,3 +23,6 @@ https://link.springer.com/article/10.1007/s10489-021-02351-0
 https://link.springer.com/chapter/10.1007/978-981-15-2071-6_15
 !!! https://link.springer.com/chapter/10.1007/978-981-10-8848-3_66
 !!! https://link.springer.com/chapter/10.1007/978-3-030-02925-8_10
+https://link.springer.com/chapter/10.1007/978-3-030-67220-1_2
+https://link.springer.com/chapter/10.1007/978-3-030-34986-8_25
+https://link.springer.com/article/10.1007/s11042-019-08441-z
