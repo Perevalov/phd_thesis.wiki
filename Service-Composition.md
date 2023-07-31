@@ -12,3 +12,14 @@ https://ieeexplore.ieee.org/document/9002278
 https://link.springer.com/chapter/10.1007/978-3-642-45263-5_5
 https://www.sciencedirect.com/science/article/abs/pii/S0020025514005428?via%3Dihub
 https://link.springer.com/article/10.1007/s12652-022-04209-w
+https://link.springer.com/article/10.1007/s12652-022-03932-8
+!!! https://link.springer.com/article/10.1007/s11761-023-00363-x
+https://link.springer.com/article/10.1007/s12652-022-03761-9
+https://link.springer.com/article/10.1007/s00766-023-00401-2
+https://link.springer.com/article/10.1007/s10462-020-09940-4
+https://link.springer.com/chapter/10.1007/978-3-030-59506-7_15
+!!! https://link.springer.com/chapter/10.1007/978-3-031-21216-1_16
+https://link.springer.com/article/10.1007/s10489-021-02351-0
+https://link.springer.com/chapter/10.1007/978-981-15-2071-6_15
+!!! https://link.springer.com/chapter/10.1007/978-981-10-8848-3_66
+!!! https://link.springer.com/chapter/10.1007/978-3-030-02925-8_10
