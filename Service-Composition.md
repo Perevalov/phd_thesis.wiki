@@ -1,3 +1,7 @@
+# Ask
+
+https://link.springer.com/article/10.1186/s40537-022-00600-8 (online demo?)
+
 # Ideas
 
 * CPN provides key definitions and algorithms
