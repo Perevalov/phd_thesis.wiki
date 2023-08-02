@@ -1,3 +1,10 @@
+# Ideas
+
+* CPN provides key definitions and algorithms
+* RDF ontology is a physical implementation of it
+  * Because any random implementation is not proven
+  * Example: BPMN 2.0 is a notation implemented by many other platforms
+
 # Related Work
 
 * https://dl.acm.org/doi/10.1145/3389147
