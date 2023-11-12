@@ -1,0 +1,1 @@
+https://www.clarin.eu/resource-families/corpora-academic-texts
