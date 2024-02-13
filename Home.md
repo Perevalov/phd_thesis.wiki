@@ -127,6 +127,7 @@ Welcome to the Ph.D. Thesis wiki!
 * https://knowledge-nlp.github.io/kdd2023/papers/Kumar5.pdf
 * https://link.springer.com/article/10.1007/s10489-023-04849-1
 * https://arxiv.org/pdf/2309.05201.pdf
+* https://arxiv.org/pdf/2308.14436.pdf
 
 ## Different topics
 
@@ -136,3 +137,5 @@ Welcome to the Ph.D. Thesis wiki!
 * https://arxiv.org/pdf/2308.03688.pdf LLMs as Agents
 * https://arxiv.org/pdf/2308.14321.pdf diagnosis prediction with LLMs
 * https://arxiv.org/pdf/2309.11361.pdf KGQA for MatSci
+* https://arxiv.org/pdf/2309.03118.pdf Search for Domain Knowledge with LLMs
+* https://arxiv.org/pdf/2309.11206.pdf KG to text LLMs
