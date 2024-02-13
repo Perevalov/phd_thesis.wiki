@@ -125,6 +125,7 @@ Welcome to the Ph.D. Thesis wiki!
 * https://www.ijcai.org/proceedings/2023/0571.pdf
 * https://drops.dagstuhl.de/storage/01oasics/oasics-vol113-slate2023/OASIcs.SLATE.2023.1/OASIcs.SLATE.2023.1.pdf
 * https://knowledge-nlp.github.io/kdd2023/papers/Kumar5.pdf
+* https://link.springer.com/article/10.1007/s10489-023-04849-1
 
 ## Different topics
 
