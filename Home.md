@@ -120,8 +120,15 @@ Welcome to the Ph.D. Thesis wiki!
 * https://dl.acm.org/doi/abs/10.1145/3576842.3589161
 * https://arxiv.org/pdf/2305.01750.pdf
 * https://link.springer.com/chapter/10.1007/978-3-031-30672-3_39#Sec12
+* https://arxiv.org/pdf/2308.12060.pdf
+* https://ieeexplore.ieee.org/abstract/document/10217649
+* https://www.ijcai.org/proceedings/2023/0571.pdf
+* https://drops.dagstuhl.de/storage/01oasics/oasics-vol113-slate2023/OASIcs.SLATE.2023.1/OASIcs.SLATE.2023.1.pdf
+* https://knowledge-nlp.github.io/kdd2023/papers/Kumar5.pdf
 
 ## Different topics
 
 * https://arxiv.org/pdf/2308.10168.pdf LLMs vs KGs
 * https://arxiv.org/pdf/2308.09862.pdf ODQA for Hindi
+* https://www.diva-portal.org/smash/get/diva2:1773053/FULLTEXT01.pdf QA over Git
+* https://arxiv.org/pdf/2308.03688.pdf LLMs as Agents
