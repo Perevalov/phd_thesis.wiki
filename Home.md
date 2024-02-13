@@ -132,3 +132,4 @@ Welcome to the Ph.D. Thesis wiki!
 * https://arxiv.org/pdf/2308.09862.pdf ODQA for Hindi
 * https://www.diva-portal.org/smash/get/diva2:1773053/FULLTEXT01.pdf QA over Git
 * https://arxiv.org/pdf/2308.03688.pdf LLMs as Agents
+* https://arxiv.org/pdf/2308.14321.pdf diagnosis prediction with LLMs
