@@ -133,3 +133,4 @@ Welcome to the Ph.D. Thesis wiki!
 * https://www.diva-portal.org/smash/get/diva2:1773053/FULLTEXT01.pdf QA over Git
 * https://arxiv.org/pdf/2308.03688.pdf LLMs as Agents
 * https://arxiv.org/pdf/2308.14321.pdf diagnosis prediction with LLMs
+* https://arxiv.org/pdf/2309.11361.pdf KGQA for MatSci
