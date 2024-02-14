@@ -156,3 +156,4 @@ Welcome to the Ph.D. Thesis wiki!
 * https://link.springer.com/chapter/10.1007/978-981-99-7022-3_34 related work on IR-based vs SemPars-based
 * https://ieeexplore.ieee.org/abstract/document/10287501 KGQA in agriculture
 * https://arxiv.org/pdf/2311.07850.pdf zero shot kgqa
+* http://www.afnlp.org/conferences/ijcnlp2023/proceedings/main-long/cdrom/pdf/2023.ijcnlp-long.58.pdf grailqa ++ benchmark
