@@ -131,6 +131,7 @@ Welcome to the Ph.D. Thesis wiki!
 * https://arxiv.org/pdf/2309.16248.pdf
 * https://arxiv.org/pdf/2310.15517.pdf
 * https://arxiv.org/pdf/2310.15484.pdf
+* https://oval.cs.stanford.edu/local-papers/xu-local.pdf
 
 ## Different topics
 
