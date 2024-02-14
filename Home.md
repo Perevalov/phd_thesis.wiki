@@ -129,6 +129,7 @@ Welcome to the Ph.D. Thesis wiki!
 * https://arxiv.org/pdf/2309.05201.pdf
 * https://arxiv.org/pdf/2308.14436.pdf
 * https://arxiv.org/pdf/2309.16248.pdf
+* https://arxiv.org/pdf/2310.15517.pdf
 
 ## Different topics
 
