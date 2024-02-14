@@ -159,3 +159,5 @@ Welcome to the Ph.D. Thesis wiki!
 * http://www.afnlp.org/conferences/ijcnlp2023/proceedings/main-long/cdrom/pdf/2023.ijcnlp-long.58.pdf grailqa ++ benchmark
 * https://iswc2023.semanticweb.org/wp-content/uploads/2023/11/ISWC2023_paper_386.pdf text-to-kg in history
 * https://arxiv.org/pdf/2312.06185.pdf knowledge injection for LLMs
+* https://openreview.net/pdf?id=ohixFcMzEr logic based kgqa
+* https://www.researchgate.net/publication/376601984_Evaluating_Large_Language_Models_in_Semantic_Parsing_for_Conversational_Question_Answering_over_Knowledge_Graphs evaluating LLMs for SPARQL
