@@ -133,6 +133,11 @@ Welcome to the Ph.D. Thesis wiki!
 * https://arxiv.org/pdf/2310.15484.pdf
 * https://oval.cs.stanford.edu/local-papers/xu-local.pdf
 
+## Datasets to evaluate on
+
+* MetaQA
+* WebQSP
+
 ## Different topics
 
 * https://arxiv.org/pdf/2308.10168.pdf LLMs vs KGs
@@ -162,3 +167,6 @@ Welcome to the Ph.D. Thesis wiki!
 * https://openreview.net/pdf?id=ohixFcMzEr logic based kgqa
 * https://www.researchgate.net/publication/376601984_Evaluating_Large_Language_Models_in_Semantic_Parsing_for_Conversational_Question_Answering_over_Knowledge_Graphs evaluating LLMs for SPARQL
 * https://como.ceb.cam.ac.uk/media/preprints/c4e-preprint-313.pdf KGQA LLMS + CHEMISTRY IMPORTANT
+* https://ceur-ws.org/Vol-3592/paper6.pdf subgraph extraction LLMs + KGQA
+* https://ieeexplore.ieee.org/abstract/document/10417790 LLMs + KGs for fact checking
+* https://arxiv.org/pdf/2401.00426.pdf chain of thought KGQA
