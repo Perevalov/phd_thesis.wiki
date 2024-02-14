@@ -158,3 +158,4 @@ Welcome to the Ph.D. Thesis wiki!
 * https://arxiv.org/pdf/2311.07850.pdf zero shot kgqa
 * http://www.afnlp.org/conferences/ijcnlp2023/proceedings/main-long/cdrom/pdf/2023.ijcnlp-long.58.pdf grailqa ++ benchmark
 * https://iswc2023.semanticweb.org/wp-content/uploads/2023/11/ISWC2023_paper_386.pdf text-to-kg in history
+* https://arxiv.org/pdf/2312.06185.pdf knowledge injection for LLMs
