@@ -146,3 +146,4 @@ Welcome to the Ph.D. Thesis wiki!
 * https://users.ics.forth.gr/~mountant/publications/iswc_2023_demo_mountantonakis_tzitzikas.pdf Fact Checking with GPT
 * https://jinheonbaek.github.io/cv/rs.pdf Knowledge Injection to LLMs
 * https://arxiv.org/pdf/2310.08975.pdf LLMs for KGQA via fine tuning
+* https://arxiv.org/pdf/2310.14174.pdf Schema injection for Semantic Parsing KGQA LLMs
