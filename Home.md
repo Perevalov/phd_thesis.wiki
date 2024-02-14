@@ -153,3 +153,4 @@ Welcome to the Ph.D. Thesis wiki!
 * https://link.springer.com/chapter/10.1007/978-981-99-7224-1_27 KGQA military domain
 * https://ceur-ws.org/Vol-3526/paper-08.pdf data over QALD
 * https://nlp.stanford.edu/pubs/xu2023wikidata.pdf SemPars for Wikidata
+* https://link.springer.com/chapter/10.1007/978-981-99-7022-3_34 related work on IR-based vs SemPars-based
