@@ -128,6 +128,7 @@ Welcome to the Ph.D. Thesis wiki!
 * https://link.springer.com/article/10.1007/s10489-023-04849-1
 * https://arxiv.org/pdf/2309.05201.pdf
 * https://arxiv.org/pdf/2308.14436.pdf
+* https://arxiv.org/pdf/2309.16248.pdf
 
 ## Different topics
 
