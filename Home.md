@@ -147,3 +147,4 @@ Welcome to the Ph.D. Thesis wiki!
 * https://jinheonbaek.github.io/cv/rs.pdf Knowledge Injection to LLMs
 * https://arxiv.org/pdf/2310.08975.pdf LLMs for KGQA via fine tuning
 * https://arxiv.org/pdf/2310.14174.pdf Schema injection for Semantic Parsing KGQA LLMs
+* * https://link.springer.com/chapter/10.1007/978-981-99-7224-1_24#Sec8 SPARQL generation LLMs
