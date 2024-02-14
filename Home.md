@@ -150,3 +150,4 @@ Welcome to the Ph.D. Thesis wiki!
 * https://link.springer.com/chapter/10.1007/978-981-99-7224-1_24#Sec8 SPARQL generation LLMs
 * https://link.springer.com/chapter/10.1007/978-3-031-47240-4_26 BART + SPARQL query generation
 * https://link.springer.com/chapter/10.1007/978-3-031-47240-4_19 GPT + SPARQL
+* https://link.springer.com/chapter/10.1007/978-981-99-7224-1_27 KGQA military domain
