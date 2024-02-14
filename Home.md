@@ -161,3 +161,4 @@ Welcome to the Ph.D. Thesis wiki!
 * https://arxiv.org/pdf/2312.06185.pdf knowledge injection for LLMs
 * https://openreview.net/pdf?id=ohixFcMzEr logic based kgqa
 * https://www.researchgate.net/publication/376601984_Evaluating_Large_Language_Models_in_Semantic_Parsing_for_Conversational_Question_Answering_over_Knowledge_Graphs evaluating LLMs for SPARQL
+* https://como.ceb.cam.ac.uk/media/preprints/c4e-preprint-313.pdf KGQA LLMS + CHEMISTRY IMPORTANT
