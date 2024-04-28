@@ -172,3 +172,4 @@ Welcome to the Ph.D. Thesis wiki!
 * https://arxiv.org/pdf/2401.00426.pdf chain of thought KGQA
 * https://www.nature.com/articles/s41597-024-03039-z
 * https://arxiv.org/pdf/2402.14320 (agents + kbqa)
+* https://github.com/langchain-ai/langgraph/blob/main/examples/plan-and-execute/plan-and-execute.ipynb?ref=blog.langchain.dev
