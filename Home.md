@@ -171,3 +171,4 @@ Welcome to the Ph.D. Thesis wiki!
 * https://ieeexplore.ieee.org/abstract/document/10417790 LLMs + KGs for fact checking
 * https://arxiv.org/pdf/2401.00426.pdf chain of thought KGQA
 * https://www.nature.com/articles/s41597-024-03039-z
+* https://arxiv.org/pdf/2402.14320 (agents + kbqa)
