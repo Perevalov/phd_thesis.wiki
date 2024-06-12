@@ -173,3 +173,14 @@ Welcome to the Ph.D. Thesis wiki!
 * https://www.nature.com/articles/s41597-024-03039-z
 * https://arxiv.org/pdf/2402.14320 (agents + kbqa)
 * https://github.com/langchain-ai/langgraph/blob/main/examples/plan-and-execute/plan-and-execute.ipynb?ref=blog.langchain.dev
+* https://arxiv.org/pdf/2402.16567
+
+## KGQA Agents
+
+* https://arxiv.org/html/2402.14320v1
+* https://arxiv.org/pdf/2402.11163#page=3.69
+* https://arxiv.org/pdf/2402.15131
+* https://arxiv.org/pdf/2402.16568#page=6.61
+* https://arxiv.org/pdf/2402.07630#page=4.76
+* https://arxiv.org/pdf/2403.11886
+* 
